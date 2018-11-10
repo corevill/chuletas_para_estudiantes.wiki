@@ -225,7 +225,7 @@ El índice va desde la posición cero (la primera posición) hasta la posición 
   console.log(miArray[2]); //Se pintará por consola la última posición del array (3 - 1), es decir se pintará "3"
 ---- 
 
-Para saber el tamaño del array y como somos unos cracks y sabemos que un array es un objeto, utilizamos un parámetro del objeto array llamado length, que nos indica el número de objetos que se alojan en nuestro array. Por lo que para acceder a la última posición hacemos los siguiente: 
+Para saber el tamaño del array, y como somos unos cracks y sabemos que un array es un objeto, utilizamos un parámetro del objeto array llamado length, que nos indica el número de objetos que se alojan en nuestro array. Por lo que para acceder a la última posición hacemos los siguiente: 
 
 [source,javascript]
 ----

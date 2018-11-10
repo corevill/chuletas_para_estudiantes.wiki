@@ -11,6 +11,21 @@ Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pe
 
 Mi intención es que apruebes tus exámenes, hagas tu proyecto final sin querer cortarte las venas y, lo más importante, recojas tu título, entres a currar y te des cuenta de que has aprendido a programar de la forma más guarra que tu profesor ha podido explicarte… Sí, por lo general los pobrecillos cuando escuchan Clean Code creen que les hablas de una moderna banda de pop rock…
 
+[NOTE] 
+=====
+A lo largo de esta wiki se verá código comentado. Para comentar una linea de código en JavaScript se utilizan dos Slash seguidos: 
+[source,javascript]
+----
+// Comentario
+var a = 1; // Otro comentario 
+----
+Y para comentar bloques se incluye lo siguiente: 
+[source,javascript]
+----
+/* mi bloque comentado */
+var a = /* mi otro bloque de comentario muy mal colocado */ 1;
+----
+=====
 == Syntaxys
 
 Antes de entrar en materia, un poco de rollo. Para abordar correctamente el estudio de la programación tenemos que entender que un lenguaje de programación es precisamente eso, un lenguaje, y más concretamente el lenguaje de los poderosos, ya que con él somos capaces de indicarle a nuestros computadores qué y cómo debe hacer cierta tarea.
@@ -91,13 +106,15 @@ Por ejemplo:
 
 [source,javascript]
 ----
+  // saludo es una variable que contiene una función sin parámetros y sin retorno
   var saludo = function() {
        console.log(“hola”);
-  }; // saludo es una variable que contiene una función sin parámetros y sin retorno
+  }; 
 
+  // suma es una variable de tipo function que recibe 2 parametros y retorna la suma de ambos
   var suma = function(a,b) {
        return a + b;
-  }; // suma es una variable de tipo function que recibe 2 parametros y retorna la suma de ambos
+  }; 
 
   var copiaDeFuncionSuma = suma; // las funciones pueden tratarse como variables normales, por ejemplo copiarla en otras variables, compararlas, etc.
 

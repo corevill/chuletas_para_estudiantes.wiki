@@ -174,8 +174,8 @@ El tipo object (extremadamente importante en JavaScript) se puede entender como 
      },
      //También, y muy importante, puede contener attributos de tipo function
      cuotaMensual: function() {  
-         return this.precio / this.cuotas; // La palabra reservada this, que veremos más adelante, hace referencia al contexto en el que se encuentran las variables. 
-                                           // Si no colocaramos el this, precio y cuotas serían undefined, ya que se ejecutaría en el contexto local a la función y no al del objeto por lo que nos saltaría el error "Uncaught ReferenceError: precio is not defined" (el error sería en precio ya que es la primera que se utiliza y en ese momento se para la ejecución de la función)
+         return this.precio / this.cuotas; // La palabra reservada this, que veremos más adelante, hace referencia al contexto en el que se encuentran las variables, es decir, el objeto propietario de la función cuotaMensual(). En este caso el objeto coche. 
+                                           // Si no colocaramos el this, precio y cuotas serían undefined, ya que JavaScript las intentará buscar en el contexto de la función por lo que nos saltaría el error "Uncaught ReferenceError: precio is not defined" (el error sería en precio ya que es la primera que se utiliza y en ese momento se para la ejecución de la función)
      }
   }
 ----
@@ -190,3 +190,12 @@ Para acceder a los atributos de un objetos basta con hacer lo siguiente:
   var functionCuotaMensual = coche.cuotaMensual; // Sin paréntesis, en lugar de ejecutarse la función ésta se copia en la variable functionCuotaMensual
   var fichaTecnica = coche.fichaTecnica; // Ahora la variable fichaTecnica contiene el atributo fichaTecnica (de tipo object) del objeto coche
 ----
+
+[NOTE]
+=====
+Otra forma de acceder a las variables de un objeto es la siguiente
+[source,javascript]
+----
+  var marca = coche["marca"]; //la variable marca ahora contiene el valor ford
+----
+=====

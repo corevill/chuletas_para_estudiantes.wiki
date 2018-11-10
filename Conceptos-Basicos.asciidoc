@@ -60,6 +60,9 @@ JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto signif
   var foo = 42;    // foo es ahora un Number
   var foo = 'bar'; // foo es ahora un String
   var foo = true;  // foo es ahora un Boolean
+  var foo = null;  // foo es ahora un Null
+  var foo;         // foo es ahora un Undefined
+  var foo = {};    // foo es ahora un Object
 ----
 
 Los tipos de datos que puede albergar una variable son boolean, number, string, null y undefined. Pero también function y object como veremos a continueación.

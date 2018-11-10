@@ -177,6 +177,6 @@ Para acceder a los atributos de un objetos basta con hacer lo siguiente:
   var marca = coche.marca; //la variable marca ahora contiene el valor ford
   var km = coche.fichaTecnica.km; //la variable km ahora contiene el valor 95000
   var cuotasMensual = coche.cuotaMensual(); //la variable cuota mensual contiene el valor 100.01
-  var functionCuotaMensual = coche.cuotaMensual; // Sin paréntesis en lugar de ejecutarse la función se almacena en la variable functionCuotaMensual
+  var functionCuotaMensual = coche.cuotaMensual; // Sin paréntesis, en lugar de ejecutarse la función ésta se copia en la variable functionCuotaMensual
   var fichaTecnica = coche.fichaTecnica; // Ahora la variable fichaTecnica contiene el atributo fichaTecnica (de tipo object) del objeto coche
 ----

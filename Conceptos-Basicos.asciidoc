@@ -46,9 +46,9 @@ JavaScript es probablemente uno de los lenguajes más flexibles que existen, por
 
   y1 = 5; //Modo guarro de declarar una variable e inicializar una variable
 
-  var x2, y2, z2; //Podemos declarar varias variables a la vez
+  var x2, y2, z2;                  //Podemos declarar varias variables a la vez
   var x3 = 1, y3 = x, z3 = x3+ y3; //Y también podemos declarar e inicializar varias variables a la vez
-  x4 = 1, y4 = x4, z4 = x4 + y4; //También en modo guarro
+  x4 = 1, y4 = x4, z4 = x4 + y4;   //También en modo guarro
 ----
 
 ==== Tipos de variables
@@ -57,12 +57,13 @@ JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto signif
 
 [source,javascript]
 ----
-  var foo = 42;    // foo es ahora un Number
-  var foo = 'bar'; // foo es ahora un String
-  var foo = true;  // foo es ahora un Boolean
-  var foo = null;  // foo es ahora un Null
-  var foo;         // foo es ahora un Undefined
-  var foo = {};    // foo es ahora un Object
+  var foo = 42;           // foo es ahora un Number
+  var foo = 'bar';        // foo es ahora un String
+  var foo = true;         // foo es ahora un Boolean
+  var foo = null;         // foo es ahora un Null
+  var foo;                // foo es ahora un Undefined
+  var foo = function(){}; // foo es ahora un Function
+  var foo = {};           // foo es ahora un Object
 ----
 
 Los tipos de datos que puede albergar una variable son boolean, number, string, null y undefined. Pero también function y object como veremos a continueación.
@@ -73,7 +74,7 @@ Una variable es boolean cuando alberga el valor true o false:
 
 [source,javascript]
 ----
-  var meQuiere = false; //No te quiere...
+  var meQuiere = false;   //No te quiere...
   var estoyTriste = true; //Por supuesto que lo estás...
 ---- 
 
@@ -162,16 +163,17 @@ El tipo object (extremadamente importante en JavaScript) se puede entender como 
 [source,javascript]
 ----
   var coche = {
-     marca: "Ford", //tipo string
-     precio: 5000.5, //tipo number con coma flotante
-     cuotas: 50, //tipo number entero
+     marca: "Ford",     //tipo string
+     precio: 5000.5,    //tipo number con coma flotante
+     cuotas: 50,        //tipo number entero
      puedeVolar: false, //tipo boolean
      propietario: null, //no tiene propietario, por lo tanto es nulo
-     fichaTecnica: { //Incluso puede contener otros objetos
+     fichaTecnica: {    //Incluso puede contener otros objetos
         color: "Blanco",
         km: 95000
      },
-     cuotaMensual: function() {//También, y muy importante, puede contener attributos de tipo function
+     //También, y muy importante, puede contener attributos de tipo function
+     cuotaMensual: function() {  
          return this.precio / this.cuotas;
      }
   }

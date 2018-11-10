@@ -1,10 +1,12 @@
+:toc:
+
 = Conceptos básicos de JavaScript
 
-== Definición
+== ¿Qué es JavaScript?
 
 Como resumen muy escueto, y a riesgo de que alguien vea esta descripción y me mate, JavaScript es un lenguaje interpretado con el que, mediante la ayuda de un navegador web, podemos dar dinamismo a nuestras páginas webs (valga la redundancia).
 
-== Para ubicarnos
+== Introducción
 
 En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que tienes demasiados apuntes y ejercicios que entender y poca motivación para hacerlo.
 Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan ;)
@@ -26,13 +28,14 @@ Y para comentar bloques se incluye lo siguiente:
 var a = /* mi otro bloque de comentario muy mal colocado */ 1;
 ----
 =====
+
 == Syntaxys
 
 Antes de entrar en materia, un poco de rollo. Para abordar correctamente el estudio de la programación tenemos que entender que un lenguaje de programación es precisamente eso, un lenguaje, y más concretamente el lenguaje de los poderosos, ya que con él somos capaces de indicarle a nuestros computadores qué y cómo debe hacer cierta tarea.
 
 Como todo lenguaje, para dominarlo hay que saber leerlo, escribirlo e interpretarlo. Por suerte, al igual que el lenguaje humano, existen ciertas pautas (o sintaxis) que se pueden encontrar en casi todos los lenguajes de programación. Y, por más suerte aun, la sintaxis de JavaScript es tan sencilla que enamora:
 
-=== Variables
+===  Variables
 
 JavaScript es probablemente uno de los lenguajes más flexibles que existen, por lo que para declarar variables puedes usar la palabra reservada var, aunque si la olvidas ¡él lo entenderá de todos modos! (pero ponla, no seas guarro):
 
@@ -47,7 +50,7 @@ JavaScript es probablemente uno de los lenguajes más flexibles que existen, por
   x4 = 1, y4 = x4, z4 = x4 + y4; //También en modo guarro
 ----
 
-=== Tipos de variables
+==== Tipos de variables
 
 JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto significa que al declarar una variable ésta puede albergar cualquier tipo de dato.
 
@@ -60,7 +63,7 @@ JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto signif
 
 Los tipos de datos que puede albergar una variable son boolean, number, string, null y undefined. Pero también function y object como veremos a continueación.
 
-==== Boolean	
+===== Boolean	
 
 Una variable es boolean cuando alberga el valor true o false: 
 
@@ -70,7 +73,7 @@ Una variable es boolean cuando alberga el valor true o false:
   var estoyTriste = true; //Por supuesto que lo estás...
 ---- 
 
-==== Number	
+===== Number	
 
 Una variable es number cuando contiene un número entero o con coma flotante:
 
@@ -81,7 +84,7 @@ Una variable es number cuando contiene un número entero o con coma flotante:
 
 Adicionalmente a ser capaz de representar números de coma flotante, el tipo número tiene tres valores simbólicos: +Infinity, -Infinity, y NaN (Not A Number).
 
-==== String
+===== String
 
 Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: "hola", "5", "5.9". 
 
@@ -102,7 +105,7 @@ var mensaje = "Lo siguiente está entre comillas simples: 'hola'";
 ----
 =====
 
-==== Null
+===== Null
 
 Hace referencia a la "nada":
 
@@ -111,7 +114,7 @@ Hace referencia a la "nada":
   var a = null; //la variable a es nula, no contiene valor alguno
 ----
 
-==== Undefined
+===== Undefined
 
 Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno:
 
@@ -120,7 +123,7 @@ Las variables de tipo undefined son aquellas que, o bien no se han declarado, o 
   var a; //A es undefined
 ----
 
-==== Function
+===== Function
 
 Las funciones, que veremos en profundidad más adelante, es un tipo de variable que contiene un pequeño trozo de código que extraemos para estructurar, ordenar, esclarecer, eliminar duplicidad, etc.
 
@@ -148,7 +151,7 @@ Por ejemplo:
 ----
 
 
-==== Object
+===== Object
 
 El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos. A su ves estos atributos pueden contener todos los tipos de datos presentes en este documento:
 

@@ -150,7 +150,7 @@ Por ejemplo:
 
 ==== Object
 
-El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos y estos atributos pueden contener todos los tipos de esta misma tabla:
+El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos. A su ves estos atributos pueden contener todos los tipos de datos presentes en este documento...¡INCLUSO OTROS OBJETOS!:
 
 [source,javascript]
 ----

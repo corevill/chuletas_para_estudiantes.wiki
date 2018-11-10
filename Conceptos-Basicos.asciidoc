@@ -47,7 +47,13 @@ Los tipos de datos que puede albergar una variable son boolean, number, string, 
 
 ==== Boolean	
 
-Una variable es boolean cuando alberga el valor true o false: var a = true;
+Una variable es boolean cuando alberga el valor true o false: 
+
+[source,javascript]
+----
+  var meQuiere = false; //No te quiere...
+  var estoyTriste = true; //Por supuesto que lo estás...
+---- 
 
 ==== Number	
 

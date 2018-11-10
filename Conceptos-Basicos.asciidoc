@@ -17,7 +17,7 @@ Antes de entrar en materia, un poco de rollo. Para abordar correctamente el estu
 
 Como todo lenguaje, para dominarlo hay que saber leerlo, escribirlo e interpretarlo. Por suerte, al igual que el lenguaje humano, existen ciertas pautas (o sintaxis) que se pueden encontrar en casi todos los lenguajes de programación. Y, por más suerte aun, la sintaxis de JavaScript es tan sencilla que enamora:
 
-=== Declaración de variables
+=== Variables
 
 JavaScript es probablemente uno de los lenguajes más flexibles que existen, por lo que para declarar variables puedes usar la palabra reservada var, aunque si la olvidas ¡él lo entenderá de todos modos! (pero ponla, no seas guarro):
 
@@ -32,7 +32,7 @@ JavaScript es probablemente uno de los lenguajes más flexibles que existen, por
   x4 = 1, y4 = x4, z4 = x4 + y4; //También en modo guarro
 ----
 
-===  Tipos de variables
+=== Tipos de variables
 
 JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto significa que al declarar una variable ésta puede albergar cualquier tipo de dato.
 
@@ -44,9 +44,14 @@ JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto signif
 ----
 
 Los tipos de datos que puede albergar una variable son boolean, number, string, null y undefined
-Tipo	Descripción
-Boolean	Una variable es boolean cuando alberga el valor true o false: var a = true;
-Number	Una variable es number cuando contiene un número entero o con coma flotante:
+
+==== Boolean	
+
+Una variable es boolean cuando alberga el valor true o false: var a = true;
+
+==== Number	
+
+Una variable es number cuando contiene un número entero o con coma flotante:
 
 [source,javascript]
 ----
@@ -54,16 +59,27 @@ Number	Una variable es number cuando contiene un número entero o con coma flota
 ----
 
 Adicionalmente a ser capaz de representar números de coma flotante, el tipo número tiene tres valores simbólicos: +Infinity, -Infinity, y NaN (Not A Number).
-String	Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: “hola”, “5”, “5.9”
-Null	Hace referencia a la “nada”:
+
+==== String
+
+Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: “hola”, “5”, “5.9”
+
+==== Null
+
+Hace referencia a la “nada”:
 
 [source,javascript]
 ----
   var a = null; //la variable a es nula, no contiene valor alguno
 ----
 
-Undefined	Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno: var a; //A es undefined
-function	Las funciones, que veremos en profundidad más adelante, es un tipo de variable que contiene un pequeño trozo de código que extraemos para estructurar, ordenar, esclarecer, eliminar duplicidad, etc.
+==== Undefined
+
+Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno: var a; //A es undefined
+
+==== Function
+
+Las funciones, que veremos en profundidad más adelante, es un tipo de variable que contiene un pequeño trozo de código que extraemos para estructurar, ordenar, esclarecer, eliminar duplicidad, etc.
 
 Por ejemplo:
 
@@ -87,7 +103,9 @@ Por ejemplo:
 ----
 
 
-Object	El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos y estos atributos pueden contener todos los tipos de esta misma tabla:
+==== Object
+
+El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos y estos atributos pueden contener todos los tipos de esta misma tabla:
 
 [source,javascript]
 ----

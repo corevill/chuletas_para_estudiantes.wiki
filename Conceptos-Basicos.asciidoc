@@ -8,7 +8,8 @@ Como resumen muy escueto, y a riesgo de que alguien vea esta descripción y me m
 
 == Introducción
 
-En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que tienes ya sabes qué es y cómo funciona, pero tienes demasiados apuntes y ejercicios que entender y poca motivación para hacerlo.
+En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que deduzco que ya sabes qué es y cómo funciona, pero tienes demasiados apuntes y ejercicios que entender y poca motivación para hacerlo.
+
 Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan ;)
 
 Mi intención es que apruebes tus exámenes, hagas tu proyecto final sin querer cortarte las venas y, lo más importante, recojas tu título, entres a currar y te des cuenta de que has aprendido a programar de la forma más guarra que tu profesor ha podido explicarte… Sí, por lo general los pobrecillos cuando escuchan Clean Code creen que les hablas de una moderna banda de pop rock…

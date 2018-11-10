@@ -1,0 +1,117 @@
+= Conceptos básicos de JavaScript
+
+== Definición
+
+Como resumen muy escueto, y a riesgo de que alguien vea esta descripción y me mate, JavaScript es un lenguaje interpretado con el que, mediante la ayuda de un navegador web, podemos dar dinamismo a nuestras páginas webs (valga la redundancia).
+
+== Para ubicarnos
+
+En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que tienes demasiados apuntes y ejercicios que entender y poca motivación para hacerlo.
+Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan ;)
+Mi intención es que apruebes tus exámenes, hagas tu proyecto final sin querer cortarte las venas y, lo más importante, recojas tu título, entres a currar y te des cuenta de que has aprendido a programar de la forma más guarra que tu profesor ha podido explicarte… Sí, por lo general los pobrecillos cuando escuchan Clean Code creen que les hablas de una moderna banda de pop rock…
+
+== Syntaxys
+
+Antes de entrar en materia, un poco de rollo. Para abordar correctamente el estudio de la programación tenemos que entender que un lenguaje de programación es precisamente eso, un lenguaje, y más concretamente el lenguaje de los poderosos, ya que con él somos capaces de indicarle a nuestros computadores qué y cómo debe hacer cierta tarea.
+Como todo lenguaje, para dominarlo hay que saber leerlo, escribirlo e interpretarlo. Por suerte, al igual que el lenguaje humano, existen ciertas pautas (o sintaxis) que se pueden encontrar en casi todos los lenguajes de programación. Y, por más suerte aun, la sintaxis de JavaScript es tan sencilla que enamora:
+
+=== Declaración de variables
+
+JavaScript es probablemente uno de los lenguajes más flexibles que existen, por lo que para declarar variables puedes usar la palabra reservada var, aunque si la olvidas ¡él lo entenderá de todos modos! (pero ponla, no seas guarro):
+
+[source,javascript]
+----
+  var x1 = 5; //Modo Padawan de declarar e inicializar una variable
+
+  y1 = 5; //Modo guarro de declarar una variable e inicializar una variable
+
+  var x2, y2, z2; //Podemos declarar varias variables a la vez
+  var x3 = 1, y3 = x, z3 = x3+ y3; //Y también podemos declarar e inicializar varias variables a la vez
+  x4 = 1, y4 = x4, z4 = x4 + y4; //También en modo guarro
+----
+
+===  Tipos de variables
+
+JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto significa que al declarar una variable ésta puede albergar cualquier tipo de dato.
+
+[source,javascript]
+----
+  var foo = 42;    // foo es ahora un Number
+  var foo = "bar"; // foo es ahora un String
+  var foo = true;  // foo es ahora un Boolean
+----
+
+Los tipos de datos que puede albergar una variable son boolean, number, string, null y undefined
+Tipo	Descripción
+Boolean	Una variable es boolean cuando alberga el valor true o false: var a = true;
+Number	Una variable es number cuando contiene un número entero o con coma flotante:
+
+[source,javascript]
+----
+  var a = 1, b = 5.5;
+----
+
+Adicionalmente a ser capaz de representar números de coma flotante, el tipo número tiene tres valores simbólicos: +Infinity, -Infinity, y NaN (Not A Number).
+String	Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: “hola”, “5”, “5.9”
+Null	Hace referencia a la “nada”:
+
+[source,javascript]
+----
+  var a = null; //la variable a es nula, no contiene valor alguno
+----
+
+Undefined	Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno: var a; //A es undefined
+function	Las funciones, que veremos en profundidad más adelante, es un tipo de variable que contiene un pequeño trozo de código que extraemos para estructurar, ordenar, esclarecer, eliminar duplicidad, etc.
+
+Por ejemplo:
+
+[source,javascript]
+----
+  var saludo = function() {
+       console.log(“hola”);
+  }; // saludo es una variable que contiene una función sin parámetros y sin retorno
+
+  var suma = function(a,b) {
+       return a + b;
+  }; // suma es una variable de tipo function que recibe 2 parametros y retorna la suma de ambos
+
+  var copiaDeFuncionSuma = suma; // las funciones pueden tratarse como variables normales, por ejemplo copiarla en otras variables, compararlas, etc.
+
+  var resultado = suma(5, 3); // Para ejecutar la función hay que añadir paréntesis con los parámetros correspondientes
+
+  saludo(); //Si no hay parámetros  solo colocamos el paréntesis
+
+  var resultado2 = suma(); // Como ves en este ejemplo podemos llamar a las funciones con parámetros sin pasarle estos. En cuyo caso sus parámetros dentro de la función (a y b) serán de tipo undefined. En este caso a + b (undefined + undefined) da como resultado NaN (Not A Number)
+----
+
+
+Object	El tipo object (extremadamente importante en JavaScript) se puede entender como un conjunto de atributos y estos atributos pueden contener todos los tipos de esta misma tabla:
+
+[source,javascript]
+----
+  var coche = {
+     marca: “Ford”, //tipo string
+     precio: 5000.5, //tipo number con coma flotante
+     cuotas: 50, //tipo number entero
+     puedeVolar: false, //tipo boolean
+     propietario: null, //no tiene propietario, por lo tanto es nulo
+     fichaTecnica: { //Incluso puede contener otros objetos
+        color: “Blanco”,
+        km: 95000
+     },
+     cuotaMensual: function() {//También y muy importante variable de tipo function
+         return this.precio / this.cuotas;
+     }
+  }
+----
+
+Para acceder a los atributos de un objetos basta con hacer lo siguiente:
+
+[source,javascript]
+----
+  var marca = coche.marca; //la variable marca ahora contiene el valor ford
+  var km = coche.fichaTecnica.km; //la variable km ahora contiene el valor 95000
+  var cuotasMensual = coche.cuotaMensual(); //la variable cuota mensual contiene el valor 100.01
+  var functionCuotaMensual = coche.cuotaMensual; // Sin paréntesis en lugar de ejecutarse la función se almacena en la variable functionCuotaMensual
+  var fichaTecnica = coche.fichaTecnica; // Ahora la variable fichaTecnica contiene el atributo fichaTecnica (de tipo object) del objeto coche
+----

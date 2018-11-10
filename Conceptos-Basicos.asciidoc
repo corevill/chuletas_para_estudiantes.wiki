@@ -233,6 +233,51 @@ Para saber el tamaño del array, y como somos unos cracks y sabemos que un array
   console.log(miArray[miArray.length - 1]); //Se pintará por consola la última posición del array, es decir se pintará "3"
 ---- 
 
+Para dejar claro que en un array podemos colocar cualquier tipo de dato observemos el siguiente ejemplo
+
+[source,javascript]
+----
+  var coche = {
+     marca: "Ford",
+     color: "blanco"
+  };
+  var saludar = function(){
+    console.log("HOLA");
+  }; 
+  var miArray = [1, 2.5, "hola", [1,2,3], coche, {marca: "Nissan", color:"Azul"}, saludar, function() {console.log("ADIOS")}, null ];  
+
+  console.log(miArray[0]); // Se pintará 1
+  console.log(miArray[1]); // Se pintará 2.5
+  console.log(miArray[2]); // Se pintará "hola"
+  console.log(miArray[3]); // Se pintará (3) [1, 2, 3] dependiendo del navegador, en este caso así lo pintaría Chrome
+  console.log(miArray[4]); // Se pintará {marca: "Ford", color: "blanco"}
+  console.log(miArray[5]); // Se pintará {marca: "Nissan", color: "Azul"}
+  console.log(miArray[6]); // Se pintara ƒ (){console.log("HOLA");}
+  console.log(miArray[7]); // Se pintará ƒ () {console.log("ADIOS")}
+  console.log(miArray[7]); // Se pintará null
+---- 
+
+Como puedes ver en el caso de las posiciones 3, 4 y 5 se nos devuelven objetos, por lo que podemos manipularlos de la misma manera
+
+[source,javascript]
+----
+  (...)
+  console.log(miArray[3][0]);     // Se pintará 1
+  console.log(miArray[3].length); // Se pintará 3. El tamaño del array que se encuentra en la posición 3 de miArray
+  console.log(miArray[4].marca);  // Se pintará "Ford". También valdría miArray[4]["marca"]
+  console.log(miArray[5].color);  // Se pintará "Azul". También valdría miArray[4]["color"] 
+---- 
+
+Para finalizar, en las posiciones 6 y 7 hemos incluido funciones. Para ejecutarlas haríamos lo siguiente
+
+[source,javascript]
+----
+  (...)
+  console.log(miArray[6]());  // Se pintará "HOLA"
+  console.log(miArray[7]());  // Se pintará "ADIOS" 
+---- 
+
+
 ===  Control Flow
 
 JavaScript es un lenguaje interpretado, lo que significa que cada linea de código es ejecutada en el mismo orden en que se escriben. Esto no siempre queremos que sea así, en ocasiones queremos ejecutar un trozo dependiendo de una condición, queremos repetir un código un número determinado o indeterminado de veces, etc. A esto se le denomina Control de Flujo y si eres un joven Padawan como yo sé que eres, sabrás que en programación a esto le llamamos sentencias if, for, while, switch, etc.

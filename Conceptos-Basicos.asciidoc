@@ -34,7 +34,7 @@ var a = /* mi otro bloque de comentario...y muy mal colocado */ 1;
 
 Antes de entrar en materia, un poco de rollo. Para abordar correctamente el estudio de la programación tenemos que entender que un lenguaje de programación es precisamente eso, un lenguaje, y más concretamente el lenguaje de los poderosos, ya que con él somos capaces de indicarle a nuestros computadores qué y cómo deben hacer cierta tarea.
 
-Como todo lenguaje, para dominarlo hay que saber leerlo, escribirlo e interpretarlo. Por suerte, al igual que el lenguaje humano, existen ciertas pautas (o sintaxis) que se pueden encontrar en casi todos los lenguajes de programación. Y, por más suerte aun, la sintaxis de JavaScript es tan sencilla que enamora:
+Como todo lenguaje, para dominarlo hay que saber leerlo, escribirlo e interpretarlo. Por suerte, al igual que el lenguaje humano, existen ciertas pautas (o sintaxis) que se pueden encontrar en casi todos los lenguajes de programación. Y, por más suerte aun, la sintaxis de JavaScript es tan sencilla que enamora.
 
 ===  Variables
 

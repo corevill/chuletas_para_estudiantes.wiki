@@ -174,7 +174,8 @@ El tipo object (extremadamente importante en JavaScript) se puede entender como 
      },
      //También, y muy importante, puede contener attributos de tipo function
      cuotaMensual: function() {  
-         return this.precio / this.cuotas;
+         return this.precio / this.cuotas; // La palabra reservada this, que veremos más adelante, hace referencia al contexto en el que se encuentran las variables. 
+                                           // Si no colocaramos el this, precio y cuotas serían undefined, ya que se ejecutaría en el contexto local a la función y no al del objeto por lo que nos saltaría el error "Uncaught ReferenceError: precio is not defined" (el error sería en precio ya que es la primera que se utiliza y en ese momento se para la ejecución de la función)
      }
   }
 ----

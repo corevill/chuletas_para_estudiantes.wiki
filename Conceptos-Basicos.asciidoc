@@ -199,6 +199,27 @@ Otra forma de acceder a las variables de un objeto es la siguiente
   var marca = coche["marca"]; //la variable marca ahora contiene el valor ford
 ----
 =====
+ 
+====== JSON 
+
+Aprovechando que ya sabemos qué es un JavaScript Object, vamos a aprender un nuevo concepto: JSON(acrónimo de JavaScript Object Notation, «notación de objeto de JavaScript») es un formato de texto ligero para el intercambio de datos. Para que nos entendamos, si sabemos escribir un objeto en JavaScript ya sabemos leer y escribir un objeto JSON ya que el JSON del objeto coche anteriormente visto sería el siguiente:
+
+[source,json]
+----
+{
+     marca: "Ford",     
+     precio: 5000.5,    
+     cuotas: 50,         
+     puedeVolar: false,  
+     propietario: null, 
+     fichaTecnica: {     
+        color: "Blanco",
+        km: 95000
+     }
+  }
+----
+
+Hemos retirado las funciones ya que se trata de un formato para para transferencia de datos.
 
 ===== Array
 

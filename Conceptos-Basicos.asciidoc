@@ -10,7 +10,7 @@ Como resumen muy escueto, y a riesgo de que alguien vea esta descripción y me m
 
 En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que deduzco que ya sabes qué es y cómo funciona, pero tienes demasiados apuntes, ejercicios que entender y poca motivación para hacerlos.
 
-Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan ;)
+Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan.
 
 Mi intención es que apruebes tus exámenes, hagas tu proyecto final sin querer cortarte las venas y, lo más importante, recojas tu título, entres a currar y te des cuenta de que has aprendido a programar de la forma más guarra que tu profesor ha podido explicarte… Sí, por lo general los pobrecillos cuando escuchan Clean Code creen que les hablas de una moderna banda de pop rock…
 
@@ -199,3 +199,66 @@ Otra forma de acceder a las variables de un objeto es la siguiente
   var marca = coche["marca"]; //la variable marca ahora contiene el valor ford
 ----
 =====
+
+===== Array
+
+Si eres un buen joven Padawan, y yo sé que lo eres, sabrás que no existe tal cosa como el tipo Array en JavaScript, por lo que un array no es más que una variable de tipo Object un tanto especial.
+
+Si sabes algo de matemáticas puedes entender un array como un vector en cuyas posiciones puedes guardar cualquiera de los tipos de datos vistos anteriormente. Y si no sabes mates...puedes irte de aquí 👍 
+
+[source,javascript]
+----
+  var miArray = []; //Los array se declaran mediante corchetes
+  var miOtroArray = [1, 2, 3]; // Tenemos un array de 3 posiciones
+---- 
+
+Para acceder al contenido de un array se coloca entre corchetes el índice del array al que queremos acceder: 
+
+miArray[indice]
+
+El índice va desde la posición cero (la primera posición) hasta la posición "tamaño del array" menos 1 (ya que empezamos en cero). 
+
+[source,javascript]
+----
+  var miOtroArray = [1, 2, 3];
+  console.log(miArray[0]); //Se pintará por consola la primera posición del array, es decir se pintará "1"
+  console.log(miArray[2]); //Se pintará por consola la última posición del array (3 - 1), es decir se pintará "3"
+---- 
+
+Para saber el tamaño del array y como somos unos cracks y sabemos que un array es un objeto, utilizamos un parámetro del objeto array llamado length, que nos indica el número de objetos que se alojan en nuestro array. Por lo que para acceder a la última posición hacemos los siguiente: 
+
+[source,javascript]
+----
+  var miOtroArray = [1, 2, 3]; 
+  console.log(miArray[miArray.length - 1]); //Se pintará por consola la última posición del array, es decir se pintará "3"
+---- 
+
+===  Control Flow
+
+JavaScript es un lenguaje interpretado, lo que significa que cada linea de código es ejecutada en el mismo orden en que se escriben. Esto no siempre queremos que sea así, en ocasiones queremos ejecutar un trozo dependiendo de una condición, queremos repetir un código un número determinado o indeterminado de veces, etc. A esto se le denomina Control de Flujo y si eres un joven Padawan como yo sé que eres, sabrás que en programación a esto le llamamos sentencias if, for, while, switch, etc.
+
+==== Sentencia IF...ELSE...
+
+==== Sentencia SWITCH
+
+==== Sentencia FOR
+===== Sentencia FOR...IN...
+===== Sentencia FOR...OF...
+
+==== Sentencia WHILE
+===== Sentencia DO..WHILE...
+
+==== Sentencias LABEL
+
+==== Sentencia THROW
+
+==== Sentencia TRY...CATCH...FINALLY
+
+==== Sentencia PROMISE
+resolve, reject
+
+
+
+
+
+

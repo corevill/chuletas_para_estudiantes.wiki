@@ -164,7 +164,7 @@ El tipo object (extremadamente importante en JavaScript) se puede entender como 
         color: "Blanco",
         km: 95000
      },
-     cuotaMensual: function() {//También y muy importante variable de tipo function
+     cuotaMensual: function() {//También, y muy importante, puede contener attributos de tipo function
          return this.precio / this.cuotas;
      }
   }

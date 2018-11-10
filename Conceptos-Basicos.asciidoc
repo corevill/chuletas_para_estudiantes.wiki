@@ -54,7 +54,7 @@ JavaScript es lo que se llama lenguaje de tipado débil o dinámico. Esto signif
 [source,javascript]
 ----
   var foo = 42;    // foo es ahora un Number
-  var foo = "bar"; // foo es ahora un String
+  var foo = 'bar'; // foo es ahora un String
   var foo = true;  // foo es ahora un Boolean
 ----
 
@@ -83,11 +83,28 @@ Adicionalmente a ser capaz de representar números de coma flotante, el tipo nú
 
 ==== String
 
-Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: “hola”, “5”, “5.9”
+Una variable string contiene una cadena de caracteres. Incluso si el contenido es un número: "hola", "5", "5.9". 
+
+[NOTE]
+=====
+JavaScript acepta que los strings sean declarados con dobles o simples comillas, "hola" y 'hola' son lo mismo. Esto nos permite, por ejemplo, poder incluir comillas dobles o simples en un string: 
+
+[source,javascript]
+----
+var mensaje = 'Me llamó "ignorante", ¿te lo puedes creer?';
+----
+
+O también:
+
+[source,javascript]
+----
+var mensaje = "Lo siguiente está entre comillas simples: 'hola'";
+----
+=====
 
 ==== Null
 
-Hace referencia a la “nada”:
+Hace referencia a la "nada":
 
 [source,javascript]
 ----
@@ -96,7 +113,12 @@ Hace referencia a la “nada”:
 
 ==== Undefined
 
-Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno: var a; //A es undefined
+Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno:
+
+[source,javascript]
+----
+  var a; //A es undefined
+----
 
 ==== Function
 
@@ -108,7 +130,7 @@ Por ejemplo:
 ----
   // saludo es una variable que contiene una función sin parámetros y sin retorno
   var saludo = function() {
-       console.log(“hola”);
+       console.log("hola");
   }; 
 
   // suma es una variable de tipo function que recibe 2 parametros y retorna la suma de ambos
@@ -133,13 +155,13 @@ El tipo object (extremadamente importante en JavaScript) se puede entender como 
 [source,javascript]
 ----
   var coche = {
-     marca: “Ford”, //tipo string
+     marca: "Ford", //tipo string
      precio: 5000.5, //tipo number con coma flotante
      cuotas: 50, //tipo number entero
      puedeVolar: false, //tipo boolean
      propietario: null, //no tiene propietario, por lo tanto es nulo
      fichaTecnica: { //Incluso puede contener otros objetos
-        color: “Blanco”,
+        color: "Blanco",
         km: 95000
      },
      cuotaMensual: function() {//También y muy importante variable de tipo function

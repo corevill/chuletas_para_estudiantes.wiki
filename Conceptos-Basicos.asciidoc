@@ -44,7 +44,7 @@ JavaScript es probablemente uno de los lenguajes más flexibles que existen, por
 ----
   var x1 = 5; //Modo Padawan de declarar e inicializar una variable
 
-  y1 = 5; //Modo guarro de declarar una variable e inicializar una variable
+  y1 = 5;     //Modo guarro de declarar una variable e inicializar una variable
 
   var x2, y2, z2;                  //Podemos declarar varias variables a la vez
   var x3 = 1, y3 = x, z3 = x3+ y3; //Y también podemos declarar e inicializar varias variables a la vez

@@ -8,7 +8,7 @@ Como resumen muy escueto, y a riesgo de que alguien vea esta descripción y me m
 
 == Introducción
 
-En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que deduzco que ya sabes qué es y cómo funciona, pero tienes demasiados apuntes y ejercicios que entender y poca motivación para hacerlo.
+En esta guía doy por hecho que eres un pequeño Padawan en el arte de la programación en JavaScript. Por lo que deduzco que ya sabes qué es y cómo funciona, pero tienes demasiados apuntes, ejercicios que entender y poca motivación para hacerlos.
 
 Empezaremos con conceptos extremadamente sencillos y que probablemente sepas, pero si has llegado hasta aquí es mejor que sigas paso por paso la guía que he creado para ti…pequeño Padawan ;)
 

@@ -26,7 +26,7 @@ Y para comentar bloques se incluye lo siguiente:
 [source,javascript]
 ----
 /* mi bloque comentado */
-var a = /* mi otro bloque de comentario muy mal colocado */ 1;
+var a = /* mi otro bloque de comentario...y muy mal colocado */ 1;
 ----
 =====
 

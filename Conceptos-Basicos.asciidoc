@@ -302,7 +302,7 @@ JavaScript es un lenguaje interpretado, lo que significa que cada linea de códi
 ==== Sentencia PROMISE
 resolve, reject
 
-
+== DOM
 
 
 

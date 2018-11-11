@@ -274,7 +274,7 @@ Para dejar claro que en un array podemos colocar cualquier tipo de dato observem
   console.log(miArray[0]); // Se pintará 1
   console.log(miArray[1]); // Se pintará 2.5
   console.log(miArray[2]); // Se pintará "hola"
-  console.log(miArray[3]); // Se pintará (3) [1, 2, 3] dependiendo del navegador, en este caso así lo pintaría Chrome
+  console.log(miArray[3]); // Se pintará (3) [1, 2, 3] dependiendo del navegador, en este caso así lo pintaría Chrome. Primero entre paréntesis el tamaño y luego el propio array
   console.log(miArray[4]); // Se pintará {marca: "Ford", color: "blanco"}
   console.log(miArray[5]); // Se pintará {marca: "Nissan", color: "Azul"}
   console.log(miArray[6]); // Se pintara ƒ (){console.log("HOLA");}

@@ -121,7 +121,7 @@ Hace referencia a la "nada":
 
 ===== Undefined
 
-Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin valor alguno:
+Las variables de tipo undefined son aquellas que, o bien no se han declarado, o bien se han declarado sin inicializar:
 
 [source,javascript]
 ----
